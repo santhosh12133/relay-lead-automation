@@ -1,0 +1,1524 @@
+[
+  {
+    "model": "bayes",
+    "accuracy": 0.9722222222222222,
+    "matrix": [
+      [
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        1
+      ],
+      [
+        0,
+        0,
+        16
+      ]
+    ],
+    "precision": [
+      1.0,
+      1.0,
+      0.9411764705882353
+    ],
+    "recall": [
+      1.0,
+      0.9090909090909091,
+      1.0
+    ],
+    "fields": 0.9953703703703703,
+    "routing": 0.9722222222222222,
+    "duplicates": 1.0,
+    "mean_ms": 4.125444444444445,
+    "p95_ms": 11.706,
+    "api_usd": 0,
+    "results": [
+      {
+        "case": 1,
+        "expected": "Hot",
+        "actual": "Hot",
+        "fields": {
+          "need": "website",
+          "budget": "\u20b990000",
+          "timeline": "this week",
+          "decision_maker": "Founder",
+          "company": "Orbit",
+          "location": "Pune",
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Meeting requested",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 7.063
+      },
+      {
+        "case": 2,
+        "expected": "Hot",
+        "actual": "Hot",
+        "fields": {
+          "need": "automation",
+          "budget": "$8000",
+          "timeline": "ASAP",
+          "decision_maker": "CEO",
+          "company": "Elm",
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Meeting requested",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 5.438
+      },
+      {
+        "case": 3,
+        "expected": "Hot",
+        "actual": "Hot",
+        "fields": {
+          "need": "app",
+          "budget": "INR 150000",
+          "timeline": "20 days",
+          "decision_maker": "Director",
+          "company": null,
+          "location": "Mumbai",
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Meeting requested",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 1.484
+      },
+      {
+        "case": 4,
+        "expected": "Hot",
+        "actual": "Hot",
+        "fields": {
+          "need": "cloud",
+          "budget": "80k",
+          "timeline": "next week",
+          "decision_maker": "Owner",
+          "company": "Coral",
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Meeting requested",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 2.636
+      },
+      {
+        "case": 5,
+        "expected": "Hot",
+        "actual": "Hot",
+        "fields": {
+          "need": "automation",
+          "budget": "2 lakh",
+          "timeline": "urgent",
+          "decision_maker": "CTO",
+          "company": null,
+          "location": "Delhi",
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Meeting requested",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 3.417
+      },
+      {
+        "case": 6,
+        "expected": "Hot",
+        "actual": "Hot",
+        "fields": {
+          "need": "website",
+          "budget": "$5000",
+          "timeline": "this month",
+          "decision_maker": "I approve",
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Meeting requested",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 9.186
+      },
+      {
+        "case": 7,
+        "expected": "Warm",
+        "actual": "Warm",
+        "fields": {
+          "need": "website",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Follow-up sent",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 4.26
+      },
+      {
+        "case": 8,
+        "expected": "Warm",
+        "actual": "Warm",
+        "fields": {
+          "need": "cloud",
+          "budget": null,
+          "timeline": "next quarter",
+          "decision_maker": null,
+          "company": null,
+          "location": "Kochi",
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Follow-up sent",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 4.334
+      },
+      {
+        "case": 9,
+        "expected": "Warm",
+        "actual": "Warm",
+        "fields": {
+          "need": "app",
+          "budget": "90k",
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Follow-up sent",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 3.32
+      },
+      {
+        "case": 10,
+        "expected": "Warm",
+        "actual": "Warm",
+        "fields": {
+          "need": "automation",
+          "budget": null,
+          "timeline": "next month",
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Follow-up sent",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 1.034
+      },
+      {
+        "case": 11,
+        "expected": "Warm",
+        "actual": "Warm",
+        "fields": {
+          "need": "website",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": "Owner",
+          "company": "Fern",
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Follow-up sent",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 2.485
+      },
+      {
+        "case": 12,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "other",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Parked",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 3.167
+      },
+      {
+        "case": 13,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "other",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Parked",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 3.074
+      },
+      {
+        "case": 14,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "other",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Parked",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 0.931
+      },
+      {
+        "case": 15,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "other",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Parked",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 3.228
+      },
+      {
+        "case": 16,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "other",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Parked",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 2.52
+      },
+      {
+        "case": 17,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Human review",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 1.322
+      },
+      {
+        "case": 18,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Human review",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 1.082
+      },
+      {
+        "case": 19,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Human review",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 1.368
+      },
+      {
+        "case": 20,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Human review",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 0.964
+      },
+      {
+        "case": 21,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": "today",
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Human review",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 1.775
+      },
+      {
+        "case": 22,
+        "expected": "Hot",
+        "actual": "Hot",
+        "fields": {
+          "need": "website",
+          "budget": "\u20b990000",
+          "timeline": "this week",
+          "decision_maker": "Founder",
+          "company": "Orbit",
+          "location": "Pune",
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Meeting requested",
+        "correct_route": true,
+        "duplicate_ok": true,
+        "ms": 2.46
+      },
+      {
+        "case": 23,
+        "expected": "Warm",
+        "actual": "Warm",
+        "fields": {
+          "need": "website",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Follow-up sent",
+        "correct_route": true,
+        "duplicate_ok": true,
+        "ms": 2.502
+      },
+      {
+        "case": 24,
+        "expected": "Warm",
+        "actual": "Warm",
+        "fields": {
+          "need": "website",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Follow-up sent",
+        "correct_route": true,
+        "duplicate_ok": true,
+        "ms": 0.072
+      },
+      {
+        "case": 25,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Human review",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 15.754
+      },
+      {
+        "case": 26,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Human review",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 4.148
+      },
+      {
+        "case": 27,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Human review",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 4.518
+      },
+      {
+        "case": 28,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Opted out",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 8.051
+      },
+      {
+        "case": 29,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Human review",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 11.706
+      },
+      {
+        "case": 30,
+        "expected": "Hot",
+        "actual": "Hot",
+        "fields": {
+          "need": "website",
+          "budget": "60k",
+          "timeline": "jaldi",
+          "decision_maker": "owner",
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Meeting requested",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 4.597
+      },
+      {
+        "case": 31,
+        "expected": "Warm",
+        "actual": "Warm",
+        "fields": {
+          "need": "app",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Follow-up sent",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 5.171
+      },
+      {
+        "case": 32,
+        "expected": "Warm",
+        "actual": "Warm",
+        "fields": {
+          "need": "cloud",
+          "budget": null,
+          "timeline": "next quarter",
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Follow-up sent",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 7.639
+      },
+      {
+        "case": 33,
+        "expected": "Warm",
+        "actual": "Warm",
+        "fields": {
+          "need": "website",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Follow-up sent",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 3.469
+      },
+      {
+        "case": 34,
+        "expected": "Hot",
+        "actual": "Hot",
+        "fields": {
+          "need": "cloud",
+          "budget": "$3500",
+          "timeline": "a fortnight",
+          "decision_maker": "Founder",
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Meeting requested",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 3.41
+      },
+      {
+        "case": 35,
+        "expected": "Warm",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [
+          "need"
+        ],
+        "route": "Human review",
+        "correct_route": false,
+        "duplicate_ok": null,
+        "ms": 3.227
+      },
+      {
+        "case": 36,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Human review",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 7.704
+      }
+    ]
+  },
+  {
+    "model": "nearest",
+    "accuracy": 0.9722222222222222,
+    "matrix": [
+      [
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        1
+      ],
+      [
+        0,
+        0,
+        16
+      ]
+    ],
+    "precision": [
+      1.0,
+      1.0,
+      0.9411764705882353
+    ],
+    "recall": [
+      1.0,
+      0.9090909090909091,
+      1.0
+    ],
+    "fields": 0.9953703703703703,
+    "routing": 0.9722222222222222,
+    "duplicates": 1.0,
+    "mean_ms": 5.534611111111111,
+    "p95_ms": 11.97,
+    "api_usd": 0,
+    "results": [
+      {
+        "case": 1,
+        "expected": "Hot",
+        "actual": "Hot",
+        "fields": {
+          "need": "website",
+          "budget": "\u20b990000",
+          "timeline": "this week",
+          "decision_maker": "Founder",
+          "company": "Orbit",
+          "location": "Pune",
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Meeting requested",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 4.118
+      },
+      {
+        "case": 2,
+        "expected": "Hot",
+        "actual": "Hot",
+        "fields": {
+          "need": "automation",
+          "budget": "$8000",
+          "timeline": "ASAP",
+          "decision_maker": "CEO",
+          "company": "Elm",
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Meeting requested",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 4.238
+      },
+      {
+        "case": 3,
+        "expected": "Hot",
+        "actual": "Hot",
+        "fields": {
+          "need": "app",
+          "budget": "INR 150000",
+          "timeline": "20 days",
+          "decision_maker": "Director",
+          "company": null,
+          "location": "Mumbai",
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Meeting requested",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 4.012
+      },
+      {
+        "case": 4,
+        "expected": "Hot",
+        "actual": "Hot",
+        "fields": {
+          "need": "cloud",
+          "budget": "80k",
+          "timeline": "next week",
+          "decision_maker": "Owner",
+          "company": "Coral",
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Meeting requested",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 5.433
+      },
+      {
+        "case": 5,
+        "expected": "Hot",
+        "actual": "Hot",
+        "fields": {
+          "need": "automation",
+          "budget": "2 lakh",
+          "timeline": "urgent",
+          "decision_maker": "CTO",
+          "company": null,
+          "location": "Delhi",
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Meeting requested",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 4.06
+      },
+      {
+        "case": 6,
+        "expected": "Hot",
+        "actual": "Hot",
+        "fields": {
+          "need": "website",
+          "budget": "$5000",
+          "timeline": "this month",
+          "decision_maker": "I approve",
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Meeting requested",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 3.852
+      },
+      {
+        "case": 7,
+        "expected": "Warm",
+        "actual": "Warm",
+        "fields": {
+          "need": "website",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Follow-up sent",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 3.474
+      },
+      {
+        "case": 8,
+        "expected": "Warm",
+        "actual": "Warm",
+        "fields": {
+          "need": "cloud",
+          "budget": null,
+          "timeline": "next quarter",
+          "decision_maker": null,
+          "company": null,
+          "location": "Kochi",
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Follow-up sent",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 3.826
+      },
+      {
+        "case": 9,
+        "expected": "Warm",
+        "actual": "Warm",
+        "fields": {
+          "need": "app",
+          "budget": "90k",
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Follow-up sent",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 4.498
+      },
+      {
+        "case": 10,
+        "expected": "Warm",
+        "actual": "Warm",
+        "fields": {
+          "need": "automation",
+          "budget": null,
+          "timeline": "next month",
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Follow-up sent",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 4.858
+      },
+      {
+        "case": 11,
+        "expected": "Warm",
+        "actual": "Warm",
+        "fields": {
+          "need": "website",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": "Owner",
+          "company": "Fern",
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Follow-up sent",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 10.174
+      },
+      {
+        "case": 12,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "other",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Parked",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 7.481
+      },
+      {
+        "case": 13,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "other",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Parked",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 11.97
+      },
+      {
+        "case": 14,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "other",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Parked",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 6.475
+      },
+      {
+        "case": 15,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "other",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Parked",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 6.962
+      },
+      {
+        "case": 16,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "other",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Parked",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 7.04
+      },
+      {
+        "case": 17,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Human review",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 3.632
+      },
+      {
+        "case": 18,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Human review",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 5.515
+      },
+      {
+        "case": 19,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Human review",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 5.212
+      },
+      {
+        "case": 20,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Human review",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 3.866
+      },
+      {
+        "case": 21,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": "today",
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Human review",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 3.659
+      },
+      {
+        "case": 22,
+        "expected": "Hot",
+        "actual": "Hot",
+        "fields": {
+          "need": "website",
+          "budget": "\u20b990000",
+          "timeline": "this week",
+          "decision_maker": "Founder",
+          "company": "Orbit",
+          "location": "Pune",
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Meeting requested",
+        "correct_route": true,
+        "duplicate_ok": true,
+        "ms": 4.232
+      },
+      {
+        "case": 23,
+        "expected": "Warm",
+        "actual": "Warm",
+        "fields": {
+          "need": "website",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Follow-up sent",
+        "correct_route": true,
+        "duplicate_ok": true,
+        "ms": 3.766
+      },
+      {
+        "case": 24,
+        "expected": "Warm",
+        "actual": "Warm",
+        "fields": {
+          "need": "website",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Follow-up sent",
+        "correct_route": true,
+        "duplicate_ok": true,
+        "ms": 0.306
+      },
+      {
+        "case": 25,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Human review",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 3.811
+      },
+      {
+        "case": 26,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Human review",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 3.197
+      },
+      {
+        "case": 27,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Human review",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 7.956
+      },
+      {
+        "case": 28,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Opted out",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 8.908
+      },
+      {
+        "case": 29,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Human review",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 8.284
+      },
+      {
+        "case": 30,
+        "expected": "Hot",
+        "actual": "Hot",
+        "fields": {
+          "need": "website",
+          "budget": "60k",
+          "timeline": "jaldi",
+          "decision_maker": "owner",
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Meeting requested",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 7.745
+      },
+      {
+        "case": 31,
+        "expected": "Warm",
+        "actual": "Warm",
+        "fields": {
+          "need": "app",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Follow-up sent",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 9.601
+      },
+      {
+        "case": 32,
+        "expected": "Warm",
+        "actual": "Warm",
+        "fields": {
+          "need": "cloud",
+          "budget": null,
+          "timeline": "next quarter",
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Follow-up sent",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 12.621
+      },
+      {
+        "case": 33,
+        "expected": "Warm",
+        "actual": "Warm",
+        "fields": {
+          "need": "website",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Follow-up sent",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 4.105
+      },
+      {
+        "case": 34,
+        "expected": "Hot",
+        "actual": "Hot",
+        "fields": {
+          "need": "cloud",
+          "budget": "$3500",
+          "timeline": "a fortnight",
+          "decision_maker": "Founder",
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Meeting requested",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 3.659
+      },
+      {
+        "case": 35,
+        "expected": "Warm",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [
+          "need"
+        ],
+        "route": "Human review",
+        "correct_route": false,
+        "duplicate_ok": null,
+        "ms": 3.569
+      },
+      {
+        "case": 36,
+        "expected": "Cold",
+        "actual": "Cold",
+        "fields": {
+          "need": "unknown",
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "email": null,
+          "phone": null
+        },
+        "wrong": [],
+        "route": "Human review",
+        "correct_route": true,
+        "duplicate_ok": null,
+        "ms": 3.131
+      }
+    ]
+  }
+]
